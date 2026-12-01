@@ -15,10 +15,10 @@ scikit-learn>=1.7.2
 # Visualization
 matplotlib>=3.10.9
 seaborn>=0.13.2
-plotly>=7.1.0
+plotly>=7.2.0
 
 # Configuration / utilities
-pyyaml>=6.0.3
+pyyaml>=6.0.4
 tqdm>=4.70.1
 
 # Logging (TensorBoardLogger is used by every config)
