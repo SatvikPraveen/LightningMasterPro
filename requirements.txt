@@ -22,4 +22,4 @@ pyyaml>=6.0.4
 tqdm>=4.70.1
 
 # Logging (TensorBoardLogger is used by every config)
-tensorboard>=2.21.0
+tensorboard>=2.22.0
