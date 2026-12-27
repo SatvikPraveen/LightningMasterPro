@@ -156,3 +156,7 @@ Python 3.9+, PyTorch 2.1+, Lightning 2.1+, TorchMetrics 1.2+, jsonargparse. See 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
